@@ -11,7 +11,7 @@
 
 ## Product links
 
-- Live product URL: not deployed. Deployment requires a Node host and persistent writable storage; no hosting account was connected in this workspace.
+- Live product URL: https://ajaia-docs-sb8u.onrender.com (Render free web service; local JSON files may reset after restart/redeploy).
 - Walkthrough URL: pending recording.
 
 ## Review flow
@@ -20,4 +20,4 @@ Start with `npm start`, then open `http://localhost:3000`. Alice owns the sample
 
 ## Status
 
-Working in the local app: document create/edit/rename/delete, rich-text basics, automatic persistence, text/Markdown import, ownership and sharing views, role-based server checks, and account switching for demonstration. The app does not implement real authentication, concurrent editing, multi-instance storage, or a hosted deployment. Next work: real sessions, Postgres, optimistic concurrency/version history, and deployment with a persistent database.
+Working in the local and live app: document create/edit/rename/delete, rich-text basics, automatic persistence while the server instance is running, text/Markdown import, ownership and sharing views, role-based server checks, and account switching for demonstration. The app does not implement real authentication, concurrent editing, or multi-instance storage. Next work: real sessions, Postgres, optimistic concurrency/version history, and deployment with persistent database storage.

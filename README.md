@@ -41,7 +41,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for component boundaries, data flow, secu
 
 ## Deployment
 
-`render.yaml` configures a free Render web service using `npm install` and `npm start`. Render requires this source to be in a GitHub, GitLab, or Bitbucket repository. The free service has an ephemeral filesystem: documents persist across refreshes while the instance is running, but may be lost after restart, spin-down, or redeploy. Render persistent disks require a paid service, so this submission does not silently provision one. No live URL is included because the repository has not been connected to a hosting account. For dependable deployed persistence, use managed Postgres and update the storage adapter before presenting the URL as production-like.
+`render.yaml` configures a free Render web service using `npm install` and `npm start`. The live demo is [https://ajaia-docs-sb8u.onrender.com](https://ajaia-docs-sb8u.onrender.com). Render requires this source to be in a GitHub, GitLab, or Bitbucket repository. The free service has an ephemeral filesystem: documents persist across refreshes while the instance is running, but may be lost after restart, spin-down, or redeploy. Render persistent disks require a paid service, so this submission does not silently provision one. For dependable deployed persistence, use managed Postgres and update the storage adapter before presenting the URL as production-like.
 
 ## Known limits
 
